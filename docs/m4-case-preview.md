@@ -127,6 +127,12 @@ pin a client to one release across multiple GETs or across distributed nodes.
 コミット後は2人とも更新後の6件を読みます。2つ目の版はテスト専用で、実際の
 データ元や公開環境には接続しません。
 
+## Try the workload identity boundary
+
+The optional [workload identity exercise](m4a-workload-identity-poc.md) tests whether
+an otherwise valid replacement is refused when a different workload has the same role.
+It leaves the normal operator commands untouched.
+
 This is a single-current-copy local teaching tool, not a live deploy,
 publication to a third party, tenant boundary, durable audit history, or
 production promotion approval. It handles only the fixed six synthetic
